@@ -174,18 +174,17 @@ const btnIncrease = document.querySelector(".js-increase");
 
 let size = 100;
 
-// Збільшити
 btnIncrease.addEventListener("click", () => {
   size += 20;
   box.style.width = size + "px";
   box.style.height = size + "px";
 });
 
-// Зменшити
+
 btnDecrease.addEventListener("click", () => {
   size -= 20;
 
-  // щоб не зменшувався до від'ємних значень
+
   if (size < 20) size = 20;
 
   box.style.width = size + "px";
